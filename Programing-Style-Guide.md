@@ -16,10 +16,6 @@
 * All views must be blade type files.
 * PHP code MUST use only UTF-8.
 * File names must not be ambiguous
-*
-*
-*
-*
 ###
 
 # 3. Class Properties, and Methods # 

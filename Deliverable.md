@@ -1,5 +1,5 @@
 # 1. Team Logo # 
-<img src="https://user-images.githubusercontent.com/68916783/191358730-77c81842-85a1-48e7-ae8a-461c2132070c.png" width="300" height="300" />
+<img src="https://user-images.githubusercontent.com/68916783/191358730-77c81842-85a1-48e7-ae8a-461c2132070c.png" width="400" height="300" />
 
 # 2. Project model # 
 

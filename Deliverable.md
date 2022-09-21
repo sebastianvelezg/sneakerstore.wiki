@@ -10,3 +10,6 @@ This project consists in a web aplication, made with MVC usin the Laravel 9 fram
 # 3. Class Diagram # 
 
 # 4. Arquitecture Diagram # 
+<img src="https://user-images.githubusercontent.com/68916783/191416595-408d8b54-8303-4056-90a3-8f9a7791396b.png" width="300"
+https://user-images.githubusercontent.com/68916783/191416595-408d8b54-8303-4056-90a3-8f9a7791396b.png
+ height="300" />

@@ -11,4 +11,4 @@ This project consists in a web aplication, made with MVC usin the Laravel 9 fram
 <img src="https://user-images.githubusercontent.com/68916783/191534776-2104c900-ee93-4c80-ae26-0aad3025b2c9.png" width="100%" height="100%" />
 
 # 4. Arquitecture Diagram # 
-<img src="https://user-images.githubusercontent.com/105470955/191417113-48b23471-fd4f-4860-9b0b-acbc5ac1ce6a.png" width="100%" height="100%" />
+<img src="https://user-images.githubusercontent.com/68928357/191535527-ad93c8ae-b91c-407d-881d-7be7969a5904.png" width="100%" height="100%" />
